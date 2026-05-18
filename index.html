@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nebulon Labs</title>
+    <!-- encontre estas fuentes en google fonts son gratis -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- marquesina 1 - datos del autor (la puse con la etiqueta marquee que vi en youtube) -->
+    <!-- dicen que marquee esta deprecada pero en todos los navegadores funciona bien jaja -->
+    <div class="marquesina-autor">
+        <marquee behavior="scroll" direction="left" scrollamount="3">
+            &nbsp;&nbsp;&nbsp;
+             Addam Yaddyel López García &nbsp;&nbsp;|&nbsp;&nbsp; Carnet: 0901 26 21492
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+             &nbsp;&nbsp; Addam Yaddyel López García &nbsp;&nbsp;|&nbsp;&nbsp; carnet: 0901 26 21492
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+             &nbsp;&nbsp; Addam Yaddyel López García &nbsp;&nbsp;|&nbsp;&nbsp; carnet: 0901 26 21492
+            &nbsp;&nbsp;&nbsp;
+        </marquee>
+    </div>
+
+    <!-- marquesina 2 - noticias rapidas (esta la hice con css animation porque es mas profesional) -->
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <span><b></b> Proyecto AURA en fase beta</span>
+            <span><b></b> Nuevo colaborador: Dr. Yael Torres</span>
+            <span><b></b> Ronda Serie A abierta</span>
+            <span><b></b> NebuOS 2.4 lanzado con éxito</span>
+            <span><b></b> Alianza con CerberusTech confirmada</span>
+            <span><b></b> Lab de IA expandido a 3 países</span>
+            <span><b></b> NebuCon 2026: más de 1200 asistentes</span>
+            <span><b></b> Paper publicado en NeuralForum Buenos Aires</span>
+            <!-- hay que duplicarlo para que no se corte la animacion al llegar al final -->
+            <span><b></b> Proyecto AURA en fase beta</span>
+            <span><b></b> Nuevo colaborador: Dr. Yael Torres</span>
+            <span><b></b> Ronda Serie A abierta</span>
+            <span><b></b> NebuOS 2.4 lanzado con éxito</span>
+            <span><b></b> Alianza con CerberusTech confirmada</span>
+            <span><b></b> Lab de IA expandido a 3 países</span>
+            <span><b></b> NebuCon 2026: más de 1200 asistentes</span>
+            <span><b></b> Paper publicado en NeuralForum Buenos Aires</span>
+        </div>
+    </div>
+
+    <!-- navbar / menu de navegacion -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <!-- el logo va aqui -->
+            <div class="Logo">Nebulon Labs</div>
+
+            <!-- boton para movil (hamburguesa) -->
+            <!-- aprendi el aria-label en un video de accesibilidad -->
+            <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- links del menu -->
+            <ul id="primary-navigation" class="nav-menu">
+                <li class="nav-item"><a href="index.html">Inicio</a></li>
+                <li class="nav-item"><a href="quienes-somos.html">Quienes Somos</a></li>
+                <li class="nav-item"><a href="acerca-de.html">Acerca de</a></li>
+                <li class="nav-item"><a href="proyectos.html">Proyectos</a></li>
+                <li class="nav-item"><a href="inversionistas.html">Inversionistas</a></li>
+                <li class="nav-item"><a href="colaboradores.html">Colaboradores</a></li>
+                <li class="nav-item"><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- seccion principal (hero) -->
+    <main>
+        <!-- esto es como un subtitulo pequeño arriba del titulo -->
+        <div class="hero-eyebrow">Bienvenido a Nebulon Labs</div>
+        <h1>Nebulon Labs</h1>
+        <p>Innovando el futuro con tecnología de vanguardia.</p>
+    </main>
+
+    <!-- video de presentacion -->
+    <!-- IMPORTANTE: hay que poner el video en la misma carpeta que el html -->
+    <div class="video-card">
+        <div class="video-card-inner">
+
+            <div class="video-frame">
+                <!-- autoplay y muted son necesarios sino el navegador lo bloquea (aprendi eso por las malas lol) -->
+                <video class="video-player" controls autoplay muted loop playsinline preload="metadata" poster="logotipoNebulonLabs.png">
+                    <source src="AstronautaVid-1.webm" type="video/webm">
+                    <source src="AstronautaVid-1.mp4" type="video/mp4">
+                    Tu navegador no soporta video HTML5
+                </video>
+            </div>
+
+            <div class="video-card-copy">
+                <h2>Video de presentación</h2>
+                <p>Una demostración de nuestra visión espacial con un video que les deja ver nuestra ambición de explorar los confines del universo.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ===== ESTADISTICAS ===== -->
+    <!-- estos numeros los puse a mano por ahora, despues los conecto a una base de datos -->
+    <section class="stats-section">
+        <div class="stats-bar">
+            <div class="stat">
+                <div class="stat-val">12</div>
+                <div class="stat-label">Proyectos activos</div>
+            </div>
+            <div class="stat">
+                <div class="stat-val">47</div>
+                <div class="stat-label">Colaboradores</div>
+            </div>
+            <div class="stat">
+                <div class="stat-val">3</div>
+                <div class="stat-label">Países</div>
+            </div>
+            <div class="stat">
+                <div class="stat-val">$2.4M</div>
+                <div class="stat-label">Inversión captada</div>
+            </div>
+            <div class="stat">
+                <div class="stat-val">98%</div>
+                <div class="stat-label">Uptime</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NOTICIAS ===== -->
+    <!-- use article porque vi que es mejor para el SEO -->
+    <section class="tablon-section" id="noticias">
+        <div class="section-header">
+            <span class="section-icon"></span>
+            <h2>Últimas noticias</h2>
+            <div class="section-line"></div>
+            <span class="section-count">6 entradas</span>
+        </div>
+        <div class="cards-grid grid-news">
+
+            <article class="card card-news">
+                <div class="card-meta">
+                    <span class="badge badge-green">Anuncio</span>
+                    <span class="card-date">14 mayo 2026</span>
+                </div>
+                <h3>NebuOS 2.4 supera las 50 000 instalaciones en su primera semana</h3>
+                <p>El sistema operativo ligero alcanzó un hito histórico tras su lanzamiento masivo en mercados latinoamericanos.</p>
+            </article>
+
+            <article class="card card-news">
+                <div class="card-meta">
+                    <span class="badge badge-blue">Inversión</span>
+                    <span class="card-date">10 mayo 2026</span>
+                </div>
+                <h3>Ronda Serie A: captamos $2.4M para expandir el laboratorio de IA</h3>
+                <p>Tres fondos de capital de riesgo confirmaron participación en la ronda más importante de nuestra historia.</p>
+            </article>
+
+            <article class="card card-news">
+                <div class="card-meta">
+                    <span class="badge badge-orange">Alianza</span>
+                    <span class="card-date">5 mayo 2026</span>
+                </div>
+                <h3>Nebulon + CerberusTech: alianza estratégica en ciberseguridad</h3>
+                <p>Ambas compañías firman un acuerdo para desarrollar soluciones de seguridad de próxima generación.</p>
+            </article>
+
+            <article class="card card-news">
+                <div class="card-meta">
+                    <span class="badge badge-purple">Investigación</span>
+                    <span class="card-date">28 abr 2026</span>
+                </div>
+                <h3>Paper: redes neuronales distribuidas en entornos de baja latencia</h3>
+                <p>El equipo de I+D presentó sus hallazgos en NeuralForum 2026 en Buenos Aires.</p>
+            </article>
+
+            <article class="card card-news">
+                <div class="card-meta">
+                    <span class="badge badge-green">Evento</span>
+                    <span class="card-date">20 abr 2026</span>
+                </div>
+                <h3>NebuCon 2026: más de 1 200 asistentes en nuestro primer congreso anual</h3>
+                <p>Desarrolladores e inversores se reunieron durante dos días en Medellín.</p>
+            </article>
+
+            <article class="card card-news">
+                <div class="card-meta">
+                    <span class="badge badge-blue">Producto</span>
+                    <span class="card-date">12 abr 2026</span>
+                </div>
+                <h3>Proyecto AURA entra en beta pública: IA generativa de bajo consumo</h3>
+                <p>AURA es el primer modelo LLM para dispositivos edge desarrollado en Latinoamérica.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ===== PROYECTOS ===== -->
+    <section class="tablon-section" id="proyectos">
+        <div class="section-header">
+            <span class="section-icon"></span>
+            <h2>Proyectos activos</h2>
+            <div class="section-line"></div>
+            <span class="section-count">5 proyectos</span>
+        </div>
+        <div class="cards-grid grid-3">
+
+            <article class="card card-project">
+                <div class="proj-icon"></div>
+                <h3>Proyecto AURA</h3>
+                <p>IA generativa optimizada para hardware limitado, desarrollada 100% en Latinoamérica.</p>
+                <span class="proj-status status-active"> En producción</span>
+                <!-- la barra de progreso la hice con puro css sin javascript -->
+                <div class="progress-bar"><span style="width:82%"></span></div>
+            </article>
+
+            <article class="card card-project">
+                <div class="proj-icon"></div>
+                <h3>NebShield</h3>
+                <p>Plataforma de ciberseguridad con detección de amenazas en tiempo real.</p>
+                <span class="proj-status status-dev"> En desarrollo</span>
+                <div class="progress-bar"><span style="width:60%"></span></div>
+            </article>
+
+            <article class="card card-project">
+                <div class="proj-icon"></div>
+                <h3>NebuMesh</h3>
+                <p>Red de comunicación descentralizada para zonas rurales sin acceso a internet convencional.</p>
+                <span class="proj-status status-dev"> En desarrollo</span>
+                <div class="progress-bar"><span style="width:45%"></span></div>
+            </article>
+
+            <article class="card card-project">
+                <div class="proj-icon"></div>
+                <h3>NebuOS</h3>
+                <p>Sistema operativo ligero basado en Linux para maximizar rendimiento en hardware de gama baja.</p>
+                <span class="proj-status status-active"> En producción</span>
+                <div class="progress-bar"><span style="width:95%"></span></div>
+            </article>
+
+            <article class="card card-project">
+                <div class="proj-icon"></div>
+                <h3>Proyecto ECHO</h3>
+                <p>Monitoreo ambiental con sensores IoT y análisis predictivo de datos climáticos.</p>
+                <span class="proj-status status-concept"> Concepto</span>
+                <div class="progress-bar"><span style="width:18%"></span></div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ===== COLABORADORES ===== -->
+    <!-- las iniciales en el avatar las puse a mano, no encontre como hacerlo automatico -->
+    <section class="tablon-section" id="colaboradores">
+        <div class="section-header">
+            <span class="section-icon"></span>
+            <h2>Colaboradores destacados</h2>
+            <div class="section-line"></div>
+            <span class="section-count">6 perfiles</span>
+        </div>
+        <div class="cards-grid grid-4">
+
+            <article class="card card-collab">
+                <div class="avatar">YT</div>
+                <div class="collab-name">Dr. Yael Torres</div>
+                <div class="collab-role">Lead Scientist · IA &amp; ML</div>
+                <div class="collab-tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">PyTorch</span>
+                    <span class="tag">NLP</span>
+                </div>
+            </article>
+
+            <article class="card card-collab">
+                <div class="avatar">MR</div>
+                <div class="collab-name">Marcos Reyes</div>
+                <div class="collab-role">Arquitecto de Sistemas</div>
+                <div class="collab-tags">
+                    <span class="tag">Linux</span>
+                    <span class="tag">C++</span>
+                    <span class="tag">Kernel</span>
+                </div>
+            </article>
+
+            <article class="card card-collab">
+                <div class="avatar">SV</div>
+                <div class="collab-name">Sofía Villanueva</div>
+                <div class="collab-role">Directora de Producto</div>
+                <div class="collab-tags">
+                    <span class="tag">UX</span>
+                    <span class="tag">Agile</span>
+                    <span class="tag">B2B</span>
+                </div>
+            </article>
+
+            <article class="card card-collab">
+                <div class="avatar">AK</div>
+                <div class="collab-name">Andrei Kovalev</div>
+                <div class="collab-role">Especialista Ciberseguridad</div>
+                <div class="collab-tags">
+                    <span class="tag">Pentest</span>
+                    <span class="tag">Rust</span>
+                    <span class="tag">Red Team</span>
+                </div>
+            </article>
+
+            <article class="card card-collab">
+                <div class="avatar">LP</div>
+                <div class="collab-name">Lucía Paredes</div>
+                <div class="collab-role">Ingeniera de Datos</div>
+                <div class="collab-tags">
+                    <span class="tag">Spark</span>
+                    <span class="tag">SQL</span>
+                    <span class="tag">dbt</span>
+                </div>
+            </article>
+
+            <article class="card card-collab">
+                <div class="avatar">OB</div>
+                <div class="collab-name">Omar Ben-Said</div>
+                <div class="collab-role">Dev IoT &amp; Embedded</div>
+                <div class="collab-tags">
+                    <span class="tag">Arduino</span>
+                    <span class="tag">RTOS</span>
+                    <span class="tag">C</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- pie de pagina -->
+    <footer class="site-footer">
+        <span><strong><em>Conocereis la verdad y la verdad os hará libres.</em></strong></span>
+        <span><strong>Nebulon Labs</strong> — Innovando el futuro con tecnología de vanguardia.</span>
+        <span>© 2026 · Todos los derechos reservados</span>
+    </footer>
+
+    <!-- el javascript va al final para que cargue mas rapido (aprendi eso en youtube) -->
+    <script src="script.js"></script>
+
+</body>
+</html>
